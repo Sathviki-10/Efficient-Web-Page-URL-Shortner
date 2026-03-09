@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Efficient URL Compression Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Efficient URL Compression Platform</h1>
+
+    <div class="input-section">
+        <input type="text" id="longUrl" placeholder="Enter Long URL">
+        <input type="text" id="customCode" placeholder="Custom short code (optional)">
+        <input type="number" id="expiry" placeholder="Expiry in seconds (optional)">
+        
+        <button id="shortBtn">Generate Short URL</button>
+        <button id="clearAllBtn">Clear All</button>
+        <button id="downloadBtn">Download CSV</button>
+        <button id="sortBtn">Sort By Clicks</button>
+    </div>
+
+    <div class="stats">
+        <p>Total URLs: <span id="totalUrls">0</span></p>
+        <p>Total Clicks: <span id="totalClicks">0</span></p>
+    </div>
+
+    <div class="search-section">
+        <input type="text" id="searchInput" placeholder="Search Short URL...">
+        <button id="searchBtn">Search</button>
+        <button id="resetBtn">Reset</button>
+    </div>
+
+    <h3>All Shortened URLs</h3>
+
+    <table id="urlTable">
+        <tr>
+            <th>Short URL</th>
+            <th>Original URL</th>
+            <th>Clicks</th>
+            <th>Expiry</th>
+            <th>Actions</th>
+        </tr>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
